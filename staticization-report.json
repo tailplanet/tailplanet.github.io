@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "project": "project-13119908",
+  "generated_at": "2026-08-21 14:10:34",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/comic/luming-yaopu",
+    "/comic/maomi-kafei",
+    "/comic/quanye-bengpao",
+    "/comic/shaqiu-eryu",
+    "/comic/tuer-xingyouji",
+    "/comic/xueyuan-bailang",
+    "/comic/yanlong-shaonian",
+    "/comic/yueying-jiuwei",
+    "/faq",
+    "/tujian"
+  ],
+  "route_count": 12,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
